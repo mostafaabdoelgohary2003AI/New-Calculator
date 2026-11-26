@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="128" alt="New-Calculator logo"></p>
+
 # Calculator
 
 A sleek, fully functional calculator built with HTML, CSS, and JavaScript. Performs all basic arithmetic operations with a clean, user-friendly interface.
